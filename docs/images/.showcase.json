@@ -1,0 +1,147 @@
+{
+ "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+ "evidence": {
+  "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+  "inputs": {
+   "description": "Generate auto-updating OBS overlays from League of Legends account, rank and recent match data for streamers.",
+   "icon_sha256": "8849c1452ebb6222b75afa52635901bee071313c07f52f415500aa20353d0738",
+   "language": "Python",
+   "license": "MIT",
+   "override_sha256": "327dde5cceeb3fc56c1f3ab60cf41fc9eab0fd0317a45eec4304f3b6c831b79c",
+   "owner": "CompleteTech-Streaming",
+   "repo": "lol-obs-overlay",
+   "topics": [
+    "complete-tech",
+    "completetech",
+    "league-of-legends",
+    "obs",
+    "overlay",
+    "python",
+    "streaming",
+    "workspace"
+   ],
+   "type": "workspace",
+   "visibility": "public"
+  },
+  "missing": [],
+  "outputs": {
+   "README.md": {
+    "sha256": "be60c00a141b810d2af37d4912806d4914b0e18e7fa4e95c712e3728369af37b"
+   },
+   "assets/banner.jpg": {
+    "sha256": "371bc34298b64ea04108cafdd5d6ca355a4f6af540bf328fd2aaa687d298f447"
+   },
+   "docs/images/banner.png": {
+    "sha256": "9c0ea222ffe015a60fd8fa507381e258f79f5d8da3720ed6bb5452adc8af40f8"
+   },
+   "docs/images/card.svg": {
+    "sha256": "58bd440ce72280a1e1f39a7cc38876a2c393a1143ad9fc7d822731dd0c8270a7"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "739292b242f177846e29689e775b8566c3fcc214777c72ce4c54e18504bd3f7b",
+ "inputs": {
+  "description": "Generate auto-updating OBS overlays from League of Legends account, rank and recent match data for streamers.",
+  "icon_sha256": "8849c1452ebb6222b75afa52635901bee071313c07f52f415500aa20353d0738",
+  "language": "Python",
+  "license": "MIT",
+  "override_sha256": "327dde5cceeb3fc56c1f3ab60cf41fc9eab0fd0317a45eec4304f3b6c831b79c",
+  "owner": "CompleteTech-Streaming",
+  "repo": "lol-obs-overlay",
+  "topics": [
+   "complete-tech",
+   "completetech",
+   "league-of-legends",
+   "obs",
+   "overlay",
+   "python",
+   "streaming",
+   "workspace"
+  ],
+  "type": "workspace",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 156890,
+   "chips": [
+    {
+     "box": [
+      520,
+      243.0,
+      182.9,
+      38
+     ],
+     "kind": "key",
+     "source": "override",
+     "text": "Five overlay files"
+    },
+    {
+     "box": [
+      714.9,
+      243.0,
+      96.1,
+      38
+     ],
+     "kind": "attr",
+     "source": "meta",
+     "text": "Python"
+    },
+    {
+     "box": [
+      823.0,
+      243.0,
+      63.6,
+      38
+     ],
+     "kind": "attr",
+     "source": "license",
+     "text": "MIT"
+    }
+   ],
+   "fingerprint": "739292b242f177846e29689e775b8566c3fcc214777c72ce4c54e18504bd3f7b",
+   "icon_source": "repo",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1026884337,
+   "scale": 2,
+   "sha256": "9c0ea222ffe015a60fd8fa507381e258f79f5d8da3720ed6bb5452adc8af40f8"
+  },
+  "card.svg": {
+   "bytes": 24931,
+   "fingerprint": "739292b242f177846e29689e775b8566c3fcc214777c72ce4c54e18504bd3f7b",
+   "repository_id": 1026884337,
+   "sha256": "58bd440ce72280a1e1f39a7cc38876a2c393a1143ad9fc7d822731dd0c8270a7"
+  }
+ },
+ "provenance": {
+  "fingerprint": "739292b242f177846e29689e775b8566c3fcc214777c72ce4c54e18504bd3f7b",
+  "first_run_at": "2026-12-28T23:05:55Z",
+  "last_changed_at": "2026-12-28T23:05:55Z",
+  "last_run_at": "2026-12-28T23:05:55Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "assets/banner.jpg",
+   "docs/images/banner.png",
+   "docs/images/card.svg"
+  ],
+  "target": {
+   "id": "CompleteTech-Streaming/lol-obs-overlay",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
